@@ -1,0 +1,77 @@
+﻿int Util::GetCpuNum()
+Result Pal::BoundGpuMemory::Map(void **)
+Result Pal::CreatePlatform(const PlatformCreateInfo &, void *, IPlatform **)
+Result Pal::Device::CreateInternalCmdAllocator(const CmdAllocatorCreateInfo &, CmdAllocator **)
+Result Pal::Device::CreateInternalGpuMemory(const GpuMemoryCreateInfo &, const GpuMemoryInternalCreateInfo &, GpuMemory **)
+Result Pal::Device::CreateInternalGpuMemoryUsingPlacement(const GpuMemoryCreateInfo &, const GpuMemoryInternalCreateInfo &, void *, GpuMemory **)
+Result Pal::Device::HwlInit()
+Result Pal::GfxDevice::CreateColorBlendStateInternal(const ColorBlendStateCreateInfo &, GfxColorBlendState **, Util::SystemAllocType) const
+Result Pal::GfxDevice::CreateDepthStencilStateInternal(const DepthStencilStateCreateInfo &, GfxDepthStencilState **, Util::SystemAllocType) const
+Result Pal::GfxDevice::CreateMsaaStateInternal(const MsaaStateCreateInfo &, GfxMsaaState **, Util::SystemAllocType) const
+Result Pal::GfxDevice::CreateRpmComputePipeline(const ComputePipelineCreateInfo &, ComputePipeline **)
+Result Pal::GfxDevice::CreateRpmGraphicsPipeline(const GraphicsPipelineCreateInfo &, const GraphicsPipelineInternalCreateInfo &, GraphicsPipeline **)
+Result Pal::GpuProfiler::Device::CountPerfCounters(File *, const PerfExperimentProperties &, uint32 *, uint32 *)
+Result Pal::GpuProfiler::Device::ExtractPerfCounterInfo(const PerfExperimentProperties &, File *, bool, uint32, PerfCounter *, uint32, PerfCounter *)
+Result Pal::GpuProfiler::Device::InitPerfettoTraceCounterState()
+Result Pal::InternalMemoryManager::AllocateGpuMem(const GpuMemoryCreateInfo &, const GpuMemoryInternalCreateInfo &, bool, GpuMemory **, gpusize *)
+Result Pal::Linux::InitMemoryProperties(OsDevice *, Pal::GpuMemoryProperties &, const struct drm_amdgpu_info_device &)
+Result Pal::Linux::OsDevice::ImportBuffer(enum amdgpu_bo_handle_type, uint32, struct amdgpu_bo_import_result *) const
+Result Pal::Linux::OsGpuMemory::FinalizeHeapSelection(const GpuMemoryCreateInfo &)
+Result Pal::Linux::OsQueue::SubmitIbsRaw(const InternalSubmitInfo &)
+Result Pal::Linux::VamMgr::AllocateVaRange(const OsDevice *, VaPartition, gpusize, gpusize)
+Result Pal::MGfx::ComputeQueueContext::UpdateRingSet(bool *, uint32, uint64)
+Result Pal::MGfx::HwComputeShaderLibrary::UnpackShaderFunctionStats(const char *, const Util::PalAbi::CodeObjectMetadata &, Util::MsgPackReader *, ShaderLibStats *) const
+Result Pal::MGfx::UniversalQueueContext::UpdateRingSet(bool *, bool, uint32, uint64)
+Result Pal::PipelineUploader::AllocatePipelineGpuMem(bool, gpusize, BoundGpuMemory &)
+Result Pal::PipelineUploader::Upload(BoundGpuMemory &)
+Result Pal::Queue::SubmitInternal(const MultiSubmitInfo &, bool)
+Result Util::Abi::PipelineAbiProcessor<vk::PalAllocator>::LoadFromBuffer(const void *, size_t) [Allocator = vk::PalAllocator]
+Samsung::Vulkan::CloseDevice
+Samsung::Vulkan::OpenDevice
+static Result Pal::GpuMemory::ValidateCreateInfo(const Device *, const GpuMemoryCreateInfo &)
+static Result Pal::GpuMemory::ValidateHeapForExplicitHeapAccess(const GpuMemoryCreateInfo &)
+static Result Pal::Image::ValidateCreateInfo(const Device *, const ImageCreateInfo &, const ImageInternalCreateInfo &)
+static Result Pal::Linux::VamMgrSingleton::GetVamMgr(const OsDevice *const, VamMgr **)
+uint
+uint16 Pal::MGfx::HwDevice::GetBaseUserDataReg(HwShaderStage) const
+uint16_t
+uint64_t
+uint8_t
+uintptr_t __cxxabiv1::readEncodedPointer(const uint8_t **, uint8_t, uintptr_t)
+virtual Pal::Linux::OsGpuMemory::~OsGpuMemory()
+virtual Result Pal::ComputeShaderLibrary::PostInit(const LibraryCreateFlags *, const PalAbi::CodeObjectMetadata &, Util::MsgPackReader *)
+virtual Result Pal::Device::CreateGpuMemory(const GpuMemoryCreateInfo &, void *, IGpuMemory **)
+virtual Result Pal::Device::CreatePinnedGpuMemory(const PinnedGpuMemoryCreateInfo &, void *, IGpuMemory **)
+virtual Result Pal::Device::WaitForFences(uint32, const IFence *const *, bool, uint64) const
+virtual Result Pal::GpuProfiler::Device::CommitSettingsAndInit()
+virtual Result Pal::GraphicsShaderLibrary::PostInit(const LibraryCreateFlags *, const PalAbi::CodeObjectMetadata &, Util::MsgPackReader *)
+virtual Result Pal::Linux::OsDevice::CreateFence(const FenceCreateInfo &, void *, IFence **) const
+virtual Result Pal::Linux::OsDevice::CreateInternalImage(const ImageCreateInfo &, const ImageInternalCreateInfo &, void *, Pal::Image **)
+virtual Result Pal::Linux::OsDevice::CreateQueueSemaphore(const QueueSemaphoreCreateInfo &, void *, IQueueSemaphore **)
+virtual Result Pal::Linux::OsDevice::Init(const HwIpLevel &)
+virtual Result Pal::Linux::OsDevice::OpenExternalSharedQueueSemaphore(const ExternalQueueSemaphoreOpenInfo &, void *, IQueueSemaphore **)
+virtual Result Pal::Linux::OsDevice::OpenFence(const FenceOpenInfo &, void *, IFence **) const
+virtual Result Pal::Linux::OsQueue::OsWaitIdle()
+virtual Result Pal::MGfx::HwComputePipeline::LinkWithLibraries(const IShaderLibrary *const *, uint32)
+virtual Result Pal::MGfx::HwDevice::CreateQueueContext(const QueueCreateInfo &, Engine *, void *, QueueContext **)
+virtual Result Pal::MGfx::HwGraphicsPipeline::LinkShaderLibraries(const GraphicsPipelineCreateInfo &)
+virtual Result Pal::MGfx::ShaderRing::AllocateGpuMemory(gpusize, ShaderRingMemory *)
+virtual Result Pal::MGfx::ShaderRingSet::Init()
+virtual Result Pal::Queue::SignalQueueSemaphore(IQueueSemaphore *, uint64)
+virtual Result Pal::Queue::WaitQueueSemaphore(IQueueSemaphore *, uint64)
+virtual Result Util::PipelineTrackingCacheLayer::Store(Util::StoreFlags, const Hash128 *, const void *, size_t, size_t)
+virtual size_t Pal::Device::GetQueueSize(const QueueCreateInfo &, Result *) const
+virtual StringView (anonymous namespace)::itanium_demangle::SpecialSubstitution::getBaseName() const
+virtual thunk to 
+VkResult vk::PipelineCompiler::Initialize()
+void (anonymous namespace)::itanium_demangle::PODSmallVector<(anonymous namespace)::itanium_demangle::ForwardTemplateReference *, 4>::dropBack(size_t) [T = (anonymous namespace)::itanium_demangle::ForwardTemplateReference *, N = 4]
+void (anonymous namespace)::itanium_demangle::PODSmallVector<(anonymous namespace)::itanium_demangle::Node *, 32>::dropBack(size_t) [T = (anonymous namespace)::itanium_demangle::Node *, N = 32]
+void (anonymous namespace)::itanium_demangle::PODSmallVector<(anonymous namespace)::itanium_demangle::PODSmallVector<(anonymous namespace)::itanium_demangle::Node *, 8> *, 4>::pop_back() [T = (anonymous namespace)::itanium_demangle::PODSmallVector<(anonymous namespace)::itanium_demangle::Node *, 8> *, N = 4]
+void *(anonymous namespace)::fallback_malloc(size_t)
+void __cxxabiv1::scan_eh_tab(scan_results &, _Unwind_Action, bool, _Unwind_Exception *, _Unwind_Context *)
+void boost::escaped_list_separator<char, std::__ndk1::char_traits<char>>::do_escape(iterator &, iterator, Token &) [Char = char, Traits = std::__ndk1::char_traits<char>, iterator = std::__ndk1::__wrap_iter<const char *>, Token = std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>]
+void boost::escaped_list_separator<wchar_t, std::__ndk1::char_traits<wchar_t>>::do_escape(iterator &, iterator, Token &) [Char = wchar_t, Traits = std::__ndk1::char_traits<wchar_t>, iterator = std::__ndk1::__wrap_iter<const wchar_t *>, Token = std::__ndk1::basic_string<wchar_t, std::__ndk1::char_traits<wchar_t>, std::__ndk1::allocator<wchar_t>>]
+void Pal::GpuMemoryEventRmtFileLogger::EndTrace()
+void Pal::Linux::OsDevice::DumpFeaturesToTrace()
+void Pal::Linux::OsGpuMemory::SetAllocRequestFlags(amdgpu_bo_alloc_request *)
+void Pal::Pm4::AssertCmdSetUserDataGfxOnCompute(ICmdBuffer *, uint32, uint32, const uint32 *)

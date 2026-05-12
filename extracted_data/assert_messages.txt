@@ -1,0 +1,100 @@
+﻿strerror
+ferror
+strerror_r
+__assert2
+Error while writing to file.
+random_device got an unexpected error
+ERROR: OUT OF MEMORY
+Feature: ERROR: Feature::Performance::SkipBatchbreakAtLightingPass.%s is not a valid meta data field name
+Internal error while dispatching %s: requested ASIC %s, backend %d, function not implemented for this backend
+error
+Feature: ERROR: Feature::Performance::DisableLlcDowngrade.%s is not a valid meta data field name
+Feature: ERROR: Feature::Debug::ShaderCompile.%s is not a valid meta data field name
+Unknown error.
+Internal error transforming arguments from VOPD to VOPDXY: vopd%c[%d] opif %s unknown.
+Feature: ERROR: Cannot PartialUpdateMetaData '%s' with source level '%s' - permission denied 
+Feature: ERROR: Feature::Tlpbb::EarlyDraw.%s is not a valid meta data field name
+Feature: ERROR: Feature::Tlpbb::OcclusionQuerySupport.%s is not a valid meta data field name
+Feature: ERROR: Feature::Performance::LlcPartitioning.%s is not a valid meta data field name
+GetInstRADataAssertNull
+*E,INTERR: internal error, opr '%s', case '%s', code 0x%x unrecognized.
+assertD16Float
+Feature: ERROR: Feature::Debug::LogFileOutput.%s is not a valid meta data field name
+Feature: ERROR: Feature::Debug::AngleCL.%s is not a valid meta data field name
+Internal error, unrecognized operand type %s (%d) in assembly path.
+ERROR: THREAD TRACE UNSUPPORTED
+Feature: ERROR: Cannot set %s with source level %s - permission denied 
+Feature: ERROR: Unknown string to StringToBool: '%s'
+Internal error while dispatching %s: requested ASIC %s, backend %d, limit is %d
+*E,INTERR: internal error building opr table, opr '%s', case '%s', code 0x%x.
+*E,INTERR: internal error, opr '%s' has no cases and no special handling.
+unspecified system_category error
+assertRawStructuredBuffersSizeDwordPadded
+GetBlkRADataAssertNull
+[IStructuredReader::CreateFromJson] Json Parse Error at in.json:%zu:%zu: %s
+error_with_option_name::m_option_style can only be one of [0, allow_dash_for_short, allow_slash_for_short, allow_long_disguise or allow_long]
+*E,INTERR: internal error building opr table, opr '%s', case '%s', src_flags 0x%x.
+Feature: ERROR: Feature::Testing::TestFeature1.%s is not a valid meta data field name
+Unspecific syntax error
+ASSERT
+Internal error transforming arguments from VOPD to VOPDXY: vopd%c[%d] opif %s no vopd operand matches.
+Feature: ERROR: Feature::Debug::SpoofToApp.%s is not a valid meta data field name
+Usage Error: Can't mix regular expression captures with POSIX matching rules
+Feature: ERROR: Feature::Performance::DepthPinningMode::%s is not a valid member of Feature::Performance::DepthPinningMode
+Feature: ERROR: Feature::Performance::TlpbbMultiTuning.%s is not a valid meta data field name
+unknown command line syntax error for '%s'
+void Pal::Pm4::AssertCmdSetUserDataGfxOnCompute(ICmdBuffer *, uint32, uint32, const uint32 *)
+Unknown error
+Feature: ERROR: Feature::Testing::GpuSpoofing.%s is not a valid meta data field name
+Feature: ERROR: Feature::Tlpbb::CoarseBinCountHardCap.%s is not a valid meta data field name
+Feature: ERROR: Feature::Tlpbb::PreemptionLevels::%s is not a valid member of Feature::Tlpbb::PreemptionLevels
+Feature: ERROR: Feature::Tlpbb::TlpbbPreemptionLevel.%s is not a valid meta data field name
+Feature: ERROR: Feature::Debug::MemoryHistogram.%s is not a valid meta data field name
+unknown error
+Override:: Failed due to parsing error: 
+Override: Unknown error: 
+Feature: ERROR: Feature::M4::TxAnisoBilerpApprox.%s is not a valid meta data field name
+Assert failure: file: %s, func: %s, line: %d
+input stream error
+Feature: ERROR: Feature::Testing::IfhOverride.%s is not a valid meta data field name
+unspecified iostream_category error
+ERROR: %s invalid parameters
+Feature: ERROR: Feature::Debug::AngleCLDebugMode::%s is not a valid member of Feature::Debug::AngleCLDebugMode
+GetOrAssertBreakHeaderAttr
+[IStructuredReader::CreateFromJson] Rerun in a debug build for more detailed error information
+programming error
+WERROR
+ERROR: PipelineCaches are being stored to disk.
+CL Original Error: %d
+Feature: ERROR: Feature::M4::DynamicCoarseBinConfig.%s is not a valid meta data field name
+Assert failure: %s, file: %s, func: %s, line: %d
+*E,INTERR: internal error building opr table, opr '%s'.
+Unknown error %d
+Werror
+Feature: ERROR: Feature::General::PbbSettings.%s is not a valid meta data field name
+Internal error during cleanup.
+money_get error
+Feature: ERROR: Feature::Tlpbb::TlpbbModeOverride.%s is not a valid meta data field name
+Feature: ERROR: Feature::Performance::TlpbbBatchBreakHeuristic.%s is not a valid meta data field name
+Feature: ERROR: Feature::Extension::ShaderSubgroupRotate.%s is not a valid meta data field name
+vnsprintf encountered an error: vsnprintf returned %d, pFormat="%s"
+Feature: ERROR: Request to set %s to value %s for source level %s after it has already been read as %s for source level %s 
+Feature: ERROR: Feature::M4::PpHizGenInVizPass.%s is not a valid meta data field name
+A repetition operator cannot be applied to a zero-width assertion.
+  The error occurred while parsing the regular expression fragment: '
+Internal error.
+Feature: ERROR: Feature::Performance::LlcDowngradeBoundary::%s is not a valid member of Feature::Performance::LlcDowngradeBoundary
+Critical error, failed to store pipeline cache in memory cache layer: %d (%s:%d:%s)
+Invalid lookbehind assertion encountered in the regular expression.
+Error! Field relative_address == IL_ADDR_REG_RELATIVE not supported for this reg type.
+output stream error
+unspecified generic_category error
+errorIdx
+Feature: ERROR: Feature::Tlpbb::CoarseBinCountSoftCap.%s is not a valid meta data field name
+IR_MODE_NEW_WITH_ERROR
+GetInstructionRADataAssertNull
+Internal error, unexpected instruction vector size %d.
+Feature: ERROR: Feature::Tlpbb::VisibilityStream.%s is not a valid meta data field name
+Feature: ERROR: Feature::Debug::LogFeatureState.%s is not a valid meta data field name
+GetOrAssertLoopRegAttr
+GetOrAssertLoopAttr

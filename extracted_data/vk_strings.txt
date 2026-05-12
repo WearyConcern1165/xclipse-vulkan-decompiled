@@ -1,0 +1,32 @@
+﻿vkEnumerateInstanceVersion
+vkCreateInstance
+vkDestroyInstance
+vkEnumeratePhysicalDevices
+vkEnumerateInstanceExtensionProperties
+vkEnumerateInstanceLayerProperties
+/AMD/VkCache/
+VkT$
+VkT$
+VkT$
+VkTW
+vkDump/appShaderProfile.json
+vkDestroyPipelineCache, handle: %p
+vkMergePipelineCaches, srcCacheCount: %u, %s%s
+vkCreatePipelineCache, handle: %p, useInitialData: %d, cacheSize: %lu, cacheEntryCount: %lu
+VkResult vk::PipelineCompiler::Initialize()
+%s/vkAppProfile.txt
+vkGetPipelineCacheData, cacheHandle:%p, cacheSize:%lu, cacheEntryCount:%lu
+NSt6__ndk110__function6__baseIFvN4Vkgc21MsgPackIteratorStatusEEEE
+NSt6__ndk110__function6__funcIZN4VkgclsINS_14basic_ofstreamIcNS_11char_traitsIcEEEENS2_5Elf64EEERT_SA_RNS2_9ElfReaderIT0_EEEUlNS2_21MsgPackIteratorStatusEE_NS_9allocatorISG_EEFvSF_EEE
+ZN4VkgclsINSt6__ndk114basic_ofstreamIcNS1_11char_traitsIcEEEENS_5Elf64EEERT_S8_RNS_9ElfReaderIT0_EEEUlNS_21MsgPackIteratorStatusEE_
+ZvKU
+ZvKU
+ZvKU
+ZvKU
+ZvKU
+ZvKU
+ZvKU
+ZvKU
+28PatternSmovkM0SmovrelsToSmov
+VkixIkjx
+@9Vkw8

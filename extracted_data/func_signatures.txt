@@ -1,0 +1,80 @@
+﻿InterpolateAtCentroid
+INT215
+INT212
+const_cast
+InterpolateAtVertexAMD
+Internal error while dispatching %s: requested ASIC %s, backend %d, function not implemented for this backend
+INT204
+INT121
+INT114
+void *(anonymous namespace)::fallback_malloc(size_t)
+constraint
+constant_load_dwordx2
+Int16
+Int8
+INT407
+INT101
+Internal error transforming arguments from VOPD to VOPDXY: vopd%c[%d] opif %s unknown.
+void (anonymous namespace)::itanium_demangle::PODSmallVector<(anonymous namespace)::itanium_demangle::ForwardTemplateReference *, 4>::dropBack(size_t) [T = (anonymous namespace)::itanium_demangle::ForwardTemplateReference *, N = 4]
+void (anonymous namespace)::itanium_demangle::PODSmallVector<(anonymous namespace)::itanium_demangle::Node *, 32>::dropBack(size_t) [T = (anonymous namespace)::itanium_demangle::Node *, N = 32]
+InternalInstructionTraceStall
+InterfaceLoggerConfig_Multithreaded
+Constant.cpp
+constant_load_byte
+uint
+ConstantFalse
+Int64
+ConstOffset
+INT216
+InternalPreCopyQueryPoolResultsSync
+intent
+InterfaceLoggerConfig_LogDirectory,%s
+constant_load_dwordx8
+intersectionIsNonEmpty
+ConstantPipeStorage
+INT117
+Internal error, unrecognized operand type %s (%d) in assembly path.
+INTEX
+InterleaveInstructionsInBetween
+Internal error while dispatching %s: requested ASIC %s, backend %d, limit is %d
+constBuf
+uint8_t
+INT112
+Integer constant '0x%08x' exceeds 21-bit range of operand (checked both signed and unsigned range).
+interp_mov_p1
+constant_load_short
+interfaceVersion
+ConstOffsets
+INT218
+INT105
+InterfaceLoggerEnabled
+interp_mov_p2
+ConstrainDstToPhysical
+uint64_t
+InterpolateAtSample
+INT203
+INT119
+Internal error transforming arguments from VOPD to VOPDXY: vopd%c[%d] opif %s no vopd operand matches.
+internalMemoryManager.cpp
+ConstrainSrcToPhysical
+ConstantSampler
+INT109
+INT301
+INTC07
+uint16 Pal::MGfx::HwDevice::GetBaseUserDataReg(HwShaderStage) const
+ConstantNull
+InterpolateAtOffset
+Const
+INTC20
+INT502
+INT034
+INT110
+INTC01
+void Pal::Pm4::AssertCmdSetUserDataGfxOnCompute(ICmdBuffer *, uint32, uint32, const uint32 *)
+INT120
+INTC02
+void Pal::Linux::OsDevice::DumpFeaturesToTrace()
+INT406
+INT205
+INT214
+INT236
